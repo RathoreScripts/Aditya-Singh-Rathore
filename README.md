@@ -53,7 +53,7 @@
 ## 🌐 Connect With Me
 
 - 💼 LinkedIn: (Add your link here)
-- 📧 Email: (Add your email here)
+- 📧 Email: rathoreaditya2007@gmail.com
 
 ---
 
